@@ -1,0 +1,15 @@
+Gravações/
+runtime/
+.venv/
+.ready
+*.onnx
+*.bin
+*.part
+*.zip
+*.mp3
+*.m4b
+*.wav
+*.txt
+!exemplo.txt
+__pycache__/
+!LEIA-ME.txt

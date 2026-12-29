@@ -1,0 +1,37 @@
+NARRADOR • Português do Brasil
+Windows 10 ou 11 de 64 bits (x64)
+
+1. Clique com o botão direito no arquivo ZIP e escolha “Extrair tudo”.
+   Abra a pasta Narrador. Escolha uma pasta em que você possa salvar arquivos.
+2. Clique duas vezes em Iniciar.cmd. Na primeira vez, deixe o computador
+   conectado à internet. O programa baixa o Python, as vozes e as ferramentas
+   de áudio. Reserve alguns gigabytes de espaço livre.
+3. Mantenha a janela do Narrador aberta. Se o navegador não abrir sozinho,
+   copie o endereço que começa com http://127.0.0.1 e cole no navegador.
+4. Escolha Dora, Alex ou Santa. Clique em “Ouvir seleção ou início”.
+   Para testar um nome, selecione a frase antes de ouvir a prévia.
+5. Cole seu texto ou abra um arquivo .txt em UTF-8. No Google Docs, use
+   Arquivo > Fazer download > Texto simples. Salve as alterações antes de
+   fechar a página. O editor não salva o texto automaticamente.
+6. Ajuste a velocidade, a pausa entre parágrafos e a duração aproximada
+   dos capítulos. Cada quebra de linha acrescenta uma pausa.
+7. Clique em “Gerar MP3 e M4B”. Mantenha o computador ligado até o fim.
+   Clique em “Gravações” para encontrar os dois arquivos. O MP3 é uma faixa
+   contínua. O M4B tem capítulos para leitores de audiolivros compatíveis.
+8. Para encerrar, feche a janela do Narrador. Na próxima vez, abra Iniciar.cmd.
+   O programa guarda a posição da última gravação completa. Para ouvir no
+   celular, envie apenas o arquivo de áudio desejado.
+
+Pronúncia
+Algumas palavras, principalmente nomes de pessoas e lugares, podem sair
+com a pronúncia errada. Em uma cópia do texto, experimente escrever o nome
+como ele soa e ouça a prévia antes de gerar o audiolivro inteiro.
+
+Privacidade
+Depois da instalação, a narração funciona sem internet. O texto é processado
+no próprio computador. A pasta Gravações contém áudios, prévias e a posição
+de leitura. Para compartilhar o programa, envie o ZIP original.
+
+Se a instalação for interrompida, confira a internet e abra Iniciar.cmd
+novamente. Se aparecer um erro de DLL, consulte o Microsoft Visual C++ x64:
+https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist

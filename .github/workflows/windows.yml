@@ -1,0 +1,22 @@
+name: Teste de narração no Windows
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/windows.yml'
+      - 'Narrador-Windows.zip'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Extrair o pacote para Windows
+        run: Expand-Archive Narrador-Windows.zip -DestinationPath unpacked
+      - name: Instalar e testar as três vozes em MP3 e M4B
+        shell: cmd
+        run: call unpacked\Narrador\Iniciar.cmd --smoke
