@@ -1,5 +1,7 @@
 # Narrador
 
+Para a versão em inglês britânico, conheça o [Narrator](https://github.com/c-stech-carter/Narrator).
+
 [Baixar o Narrador para Windows](https://github.com/c-stech-carter/Narrador/raw/refs/heads/main/Narrador-Windows.zip) · [Ouvir Dora, Alex e Santa](https://github.com/c-stech-carter/Narrador/raw/refs/heads/main/Vozes-Narrador.mp3)
 
 Crie audiolivros em português do Brasil no Windows. Ouça uma prévia com Dora, Alex ou Santa e ajuste a velocidade e as pausas. O programa gera um MP3 e um M4B com capítulos.
