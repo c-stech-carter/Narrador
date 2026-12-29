@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/windows.yml'
       - 'Narrador-Windows.zip'
+      - 'playback.cjs'
 permissions:
   contents: read
 jobs:
@@ -20,3 +21,7 @@ jobs:
       - name: Instalar e testar as três vozes em MP3 e M4B
         shell: cmd
         run: call unpacked\Narrador\Iniciar.cmd --smoke
+      - name: Testar reprodução, pausas, saltos e retomada no Edge
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.56.1
+          node playback.cjs
