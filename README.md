@@ -1,6 +1,6 @@
 # Narrador
 
-Para a versão em inglês britânico, conheça o [Narrator](https://github.com/c-stech-carter/Narrator).
+**[🇬🇧 Versão em inglês britânico · Narrator](https://github.com/c-stech-carter/Narrator)**
 
 [Baixar o Narrador para Windows](https://github.com/c-stech-carter/Narrador/raw/refs/heads/main/Narrador-Windows.zip) · [Ouvir Dora, Alex e Santa](https://github.com/c-stech-carter/Narrador/raw/refs/heads/main/Vozes-Narrador.mp3)
 
